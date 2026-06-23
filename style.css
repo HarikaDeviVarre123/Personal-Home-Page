@@ -1,0 +1,104 @@
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:linear-gradient(135deg,#0f172a,#020617);
+color:white;
+}
+
+header{
+text-align:center;
+padding:60px 20px;
+background:linear-gradient(90deg,#6366f1,#22d3ee);
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+header h1{
+font-size:46px;
+margin:0;
+letter-spacing:1px;
+}
+
+header p{
+font-size:18px;
+opacity:0.9;
+}
+
+main{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+/* GLASS CARD */
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+border:1px solid rgba(255,255,255,0.1);
+margin:25px 0;
+padding:25px;
+border-radius:18px;
+box-shadow:0 8px 25px rgba(0,0,0,0.4);
+transition:0.3s ease;
+}
+
+.card:hover{
+transform:scale(1.02);
+border:1px solid #22d3ee;
+}
+
+h2{
+color:#22d3ee;
+margin-bottom:15px;
+}
+
+h3{
+color:#a5b4fc;
+}
+
+.grid{
+display:flex;
+gap:20px;
+}
+
+.grid div{
+flex:1;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+ul li{
+background:rgba(255,255,255,0.07);
+margin:8px 0;
+padding:10px;
+border-radius:10px;
+transition:0.2s;
+}
+
+ul li:hover{
+background:rgba(34,211,238,0.2);
+transform:translateX(5px);
+}
+
+.item{
+background:rgba(255,255,255,0.06);
+padding:15px;
+margin:12px 0;
+border-radius:12px;
+border-left:4px solid #22d3ee;
+transition:0.3s;
+}
+
+.item:hover{
+transform:translateX(6px);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#020617;
+opacity:0.8;
+margin-top:30px;
+}
